@@ -4,10 +4,12 @@
 
 The Credit Card Fraud Detection and Risk Analysis Dashboard is a Power BI project designed to analyze transaction data, identify fraudulent activities, evaluate risk levels, and uncover patterns associated with credit card fraud. The dashboard provides interactive visualizations that help financial institutions monitor suspicious transactions and make data-driven decisions to reduce fraud-related losses.
 
-> BUSINESS PROBLEM 
+> BUSINESS PROBLEM
+
 Credit card fraud causes significant financial losses and operational risks for banks and financial institutions. Traditional fraud monitoring methods often struggle to identify suspicious activities quickly, resulting in delayed responses and increased losses. Organizations need a data-driven solution to detect fraudulent transactions, monitor risk levels, and identify fraud patterns across different transaction channels.
 
-> PROJECT OBJECTIVE 
+> PROJECT OBJECTIVE
+
 - Analyze credit card transaction data to identify fraudulent activities.
 - Track fraud rates and fraud amounts across transaction categories.
 - Monitor high-risk transactions and customer behavior.
@@ -17,12 +19,15 @@ Credit card fraud causes significant financial losses and operational risks for 
 
 > TOOL & TECHNOLOGIES USED
 > SQL
+
   creating table
   verifying the dataset
   checking the missing values
   checking duplicate transaction
   fraud label validation
+  
  > PYTHON ANALYSIS
+
    loading the dataset
    understanding the dataset
    timestamp conversion
@@ -34,6 +39,7 @@ Credit card fraud causes significant financial losses and operational risks for 
    faild transactions vs fraud
    monthly fraud trend
    correlation heatmap  
+   
 > POWERBI ANALYSIS
 > DASHBOARD OVERVIEW
  <img width="1280" height="690" alt="credit card fraud analysis" src="https://github.com/user-attachments/assets/1c3c7acc-c2dc-4113-975c-5b7346a82f27" />
@@ -51,6 +57,7 @@ Credit card fraud causes significant financial losses and operational risks for 
 
 > Dashboard Features
 > Transaction Analysis
+
 - Transaction distribution by type
 - ATM Withdrawal Analysis
 - Online Transaction Analysis
@@ -58,24 +65,28 @@ Credit card fraud causes significant financial losses and operational risks for 
 - Bank Transfer Analysis
 
 > Fraud Analysis
+
 - Fraudulent Transactions by Month
 - Fraud Amount Analysis
 - Fraud Rate Tracking
 - Fraud Status Distribution
 
 > Risk Assessment
+
 - High Risk Transactions
 - Medium Risk Transactions
 - Low Risk Transactions
 - Risk Score Monitoring
 
 > Customer & Merchant Insights
+
 - Merchant Category Analysis
 - Location-wise Fraud Trends
 - Card Type Analysis
 - Device Type Analysis
 
 > Security Insights
+
 - Authentication Method Analysis
 - Fraud Detection by Device
 - Fraud Patterns Across Transaction Channels
@@ -104,7 +115,8 @@ This dashboard helps organizations:
 
 The Credit Card Fraud Detection and Risk Analysis Dashboard demonstrates how data analytics and visualization can support fraud prevention efforts within financial institutions. By providing insights into transaction behavior, fraud trends, risk levels, and security measures, the dashboard enables faster risk identification, improved decision-making, and more effective fraud management strategies.
 
-> AUTHOR 
+> AUTHOR
+
 Abhishek Yadav 
 
 Data Analyst | Power BI Developer | SQL | Python | Data Visualization Enthusiast

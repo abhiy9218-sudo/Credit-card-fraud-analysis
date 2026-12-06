@@ -18,30 +18,33 @@ Credit card fraud causes significant financial losses and operational risks for 
 - Provide actionable insights through an interactive Power BI dashboard.
 
 > TOOL & TECHNOLOGIES USED
+
 > SQL
 
-  creating table
-  verifying the dataset
-  checking the missing values
-  checking duplicate transaction
-  fraud label validation
+-  creating table
+-  verifying the dataset
+-  checking the missing values
+-  checking duplicate transaction
+-  fraud label validation
   
  > PYTHON ANALYSIS
 
-   loading the dataset
-   understanding the dataset
-   timestamp conversion
-   important business KPIs
-   fraud distribution
-   fraud rate by transaction type
-   location - wise fraud rate
-   merchant category fraud rate
-   faild transactions vs fraud
-   monthly fraud trend
-   correlation heatmap  
+ -  loading the dataset
+ -  understanding the dataset
+ -  timestamp conversion
+ -  important business KPIs
+ -  fraud distribution
+ -  fraud rate by transaction type
+ -  location - wise fraud rate
+ -  merchant category fraud rate
+ -  faild transactions vs fraud
+ -  monthly fraud trend
+ -  correlation heatmap  
    
-> POWERBI ANALYSIS
+> POWER BI ANALYSIS
+
 > DASHBOARD OVERVIEW
+
  <img width="1280" height="690" alt="credit card fraud analysis" src="https://github.com/user-attachments/assets/1c3c7acc-c2dc-4113-975c-5b7346a82f27" />
 
 > Dashboard KPIs
@@ -56,6 +59,7 @@ Credit card fraud causes significant financial losses and operational risks for 
 | High-Risk Transactions | 4K |
 
 > Dashboard Features
+
 > Transaction Analysis
 
 - Transaction distribution by type

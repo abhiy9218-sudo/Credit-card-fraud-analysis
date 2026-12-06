@@ -47,6 +47,7 @@ Credit card fraud causes significant financial losses and operational risks for 
 
  <img width="1280" height="690" alt="credit card fraud analysis" src="https://github.com/user-attachments/assets/1c3c7acc-c2dc-4113-975c-5b7346a82f27" />
 
+
 > Dashboard KPIs
 
 | KPI | Value |
